@@ -1,0 +1,10 @@
+.env
+.mcp.json
+__pycache__/
+*.db
+recorder.log
+recorder.pid
+stream.db*
+check_api.py
+sim/__pycache__/
+tools/__pycache__/
