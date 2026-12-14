@@ -4,7 +4,7 @@
 Open these, side by side or as tabs:
 1. Browser tab A: https://github.com/whatdhack/space-race-whatdhack (README)
 2. Browser tab B: https://space-race.durableintel.com/#/live
-3. Terminal, `cd /mnt/c/aiw/di`, font size up, cleared. Have these commands ready (up-arrow history):
+3. Terminal, `cd /mnt/c/aiw/di/space-race-whatdhack`, font size up, cleared. Have these commands ready (up-arrow history):
    ```bash
    python3 sim/ascent_sim.py flight_sw/ascent_v1.py --az 38.55
    cat data/stand_runs/CALIBRATION.md | head -20
@@ -26,5 +26,5 @@ Run each once beforehand so output is cached/fast.
 ## Then
 Upload (Loom/YouTube unlisted), copy the public link, and run:
 ```bash
-! /mnt/c/aiw/di/tools/submit.sh "https://www.loom.com/share/…"
+! /mnt/c/aiw/di/space-race-whatdhack/tools/submit.sh "https://www.loom.com/share/…"
 ```
